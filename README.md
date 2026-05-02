@@ -113,7 +113,9 @@ STUDYING AT THE UNIVERSIDAD MAYOR DE SAN SIMÓN (UMSS)
 | ----------- | ----------- |
 |<img src="https://next.ossinsight.io/widgets/official/analyze-repo-pull-requests-size-per-month/thumbnail.png?repo_id=41986369&image_size=auto" />|<img src="https://next.ossinsight.io/widgets/official/analyze-repo-pull-request-open-to-merged/thumbnail.png?repo_id=41986369&image_size=auto" />|
 
-
+<!--  | Pull Request Size | Pull Request Lifecycle |
+| ----------- | ----------- |
+| <img src="https://next.ossinsight.io/widgets/official/analyze-repo-pull-requests-size-per-month/thumbnail.png?repo_id=41986369" /> | <img src="https://next.ossinsight.io/widgets/official/analyze-repo-pull-request-open-to-merged/thumbnail.png?repo_id=41986369" /> |  -->
 
 <p align="center">
   <strong>📊 Most Used Languages</strong>
